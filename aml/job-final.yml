@@ -1,0 +1,32 @@
+# Stage 3: the chosen setting, trained on 2010-2021 and scored ONCE on the untouched 2022-2023 holdout.
+# Submit with:  bash aml/submit.sh aml/job-final.yml inputs.setting=<chosen setting>
+# The setting comes from the validate job's chosen.json; nothing in this job is tuned on test rows.
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+type: command
+display_name: dubai-rent-final
+experiment_name: dubai-rent-phase2
+description: Phase 2 - final fit on 2010-2021, one evaluation on 2022-2023 against the area-median baseline
+
+code: .
+command: >-
+  python train.py
+  --data ${{inputs.data}}
+  --mode final
+  --setting ${{inputs.setting}}
+  --feature_set ${{inputs.feature_set}}
+  --seed ${{inputs.seed}}
+  --git_commit ${{inputs.git_commit}}
+
+inputs:
+  data:
+    type: uri_folder
+    path: azureml:dubai-rents-features:1
+  setting: __CHOSEN__                         # pass inputs.setting=<name> to submit.sh
+  feature_set: main
+  seed: 42
+  git_commit: unknown
+
+environment: azureml:sentiment-env:1
+
+identity:
+  type: user_identity

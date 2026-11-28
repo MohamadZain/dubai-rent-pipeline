@@ -1,0 +1,29 @@
+# Stage 2: model choices on validation data only (train 2010-2020, validate 2021).
+# Submit with:  bash aml/submit.sh aml/job-validate.yml
+# Adapted from Lab-8/9 job.yml: serverless compute (no compute: line), the data asset by name and
+# version, the Lab-8 environment, and the job reads the lake as you (user_identity).
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+type: command
+display_name: dubai-rent-validate
+experiment_name: dubai-rent-phase2
+description: Phase 2 - choose the HistGradientBoosting setting on 2021 validation rows; secondary question (timing features)
+
+code: .
+command: >-
+  python train.py
+  --data ${{inputs.data}}
+  --mode validate
+  --seed ${{inputs.seed}}
+  --git_commit ${{inputs.git_commit}}
+
+inputs:
+  data:
+    type: uri_folder
+    path: azureml:dubai-rents-features:1     # the retained snapshot, never a raw path
+  seed: 42
+  git_commit: unknown                         # submit.sh sets the real commit
+
+environment: azureml:sentiment-env:1          # Lab-8: Python 3.11, scikit-learn 1.5.2, pandas 2.2.3, MLflow 2.17.2
+
+identity:
+  type: user_identity
