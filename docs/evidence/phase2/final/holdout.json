@@ -1,0 +1,56 @@
+{
+  "verdict": {
+    "hypothesis": "model MAPE at least 20% lower than the area-median baseline on 2022-2023",
+    "primary_rows": "plausible",
+    "model_mape": 0.16915923845865635,
+    "baseline_mape": 0.44433978612969033,
+    "improvement": 0.6193020662586277,
+    "threshold": 0.2,
+    "supported": true,
+    "also_supported_on_all_rows": true
+  },
+  "results": {
+    "all": {
+      "model": {
+        "mape": 0.17024384676653434,
+        "mae": 1648.7598676420885,
+        "median_ape": 0.12734352261273535,
+        "within_10pct": 0.4100058844119435,
+        "within_20pct": 0.6889725253230196,
+        "median_ratio": 0.8986421990884924,
+        "n": 922777
+      },
+      "baseline": {
+        "mape": 52.48456956647686,
+        "mae": 223466.2726683618,
+        "median_ape": 0.20395899611170015,
+        "within_10pct": 0.25524368292664423,
+        "within_20pct": 0.49196609798467017,
+        "median_ratio": 1.060082304526749,
+        "n": 922777
+      },
+      "improvement": 0.9967563066978972
+    },
+    "plausible": {
+      "model": {
+        "mape": 0.16915923845865635,
+        "mae": 1234.1587567234715,
+        "median_ape": 0.127116269162097,
+        "within_10pct": 0.4106412302968449,
+        "within_20pct": 0.6897685342684426,
+        "median_ratio": 0.8985702835495553,
+        "n": 917112
+      },
+      "baseline": {
+        "mape": 0.44433978612969033,
+        "mae": 2436.6618120558605,
+        "median_ape": 0.2024147465437788,
+        "within_10pct": 0.2568137806505639,
+        "within_20pct": 0.49499297795689073,
+        "median_ratio": 1.0580065359477122,
+        "n": 917112
+      },
+      "improvement": 0.6193020662586277
+    }
+  }
+}

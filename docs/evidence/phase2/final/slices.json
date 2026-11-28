@@ -1,0 +1,388 @@
+{
+  "slices": [
+    {
+      "slice": "contract_year",
+      "value": "2023",
+      "n": 465424,
+      "model_mape": 0.19882271819701053,
+      "baseline_mape": 0.4202295430681239,
+      "model_mae": 1503.1444232784518,
+      "model_median_ratio": 0.849984706897539
+    },
+    {
+      "slice": "contract_year",
+      "value": "2022",
+      "n": 451688,
+      "model_mape": 0.13859368127373306,
+      "baseline_mape": 0.46918323064600803,
+      "model_mae": 956.9931360501641,
+      "model_median_ratio": 0.9417650954980336
+    },
+    {
+      "slice": "property_type_group",
+      "value": "Flat",
+      "n": 829954,
+      "model_mape": 0.1658879147966681,
+      "baseline_mape": 0.4360655156581502,
+      "model_mae": 1003.8159260976145,
+      "model_median_ratio": 0.900340714000082
+    },
+    {
+      "slice": "property_type_group",
+      "value": "Villa",
+      "n": 86621,
+      "model_mape": 0.2003183621509596,
+      "baseline_mape": 0.5210048988806272,
+      "model_mae": 3437.881494023373,
+      "model_median_ratio": 0.8768247216914656
+    },
+    {
+      "slice": "property_type_group",
+      "value": "Other",
+      "n": 537,
+      "model_mape": 0.198979918553581,
+      "baseline_mape": 0.8660439636670494,
+      "model_mae": 1765.4183872605995,
+      "model_median_ratio": 0.9424489700800511
+    },
+    {
+      "slice": "reg_type",
+      "value": "Renew",
+      "n": 503018,
+      "model_mape": 0.12568193533872635,
+      "baseline_mape": 0.4561594127223607,
+      "model_mae": 810.7930133267702,
+      "model_median_ratio": 0.9380417640070501
+    },
+    {
+      "slice": "reg_type",
+      "value": "New",
+      "n": 414094,
+      "model_mape": 0.22197301035774467,
+      "baseline_mape": 0.42998197140793204,
+      "model_mae": 1748.4395468627204,
+      "model_median_ratio": 0.8284151177297027
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "1",
+      "n": 330929,
+      "model_mape": 0.16846307308081102,
+      "baseline_mape": 0.4226472067594681,
+      "model_mae": 833.462214161418,
+      "model_median_ratio": 0.88935766818461
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "2",
+      "n": 286475,
+      "model_mape": 0.15040249304372214,
+      "baseline_mape": 0.48220070589467573,
+      "model_mae": 1152.473667154675,
+      "model_median_ratio": 0.9236291577732947
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "0",
+      "n": 155711,
+      "model_mape": 0.1884189809403142,
+      "baseline_mape": 0.38887594235537776,
+      "model_mae": 570.3633753920949,
+      "model_median_ratio": 0.8603086897585411
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "3",
+      "n": 101311,
+      "model_mape": 0.1726167091730817,
+      "baseline_mape": 0.4345744208063488,
+      "model_mae": 2107.7211795335256,
+      "model_median_ratio": 0.9107220759891589
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "4",
+      "n": 29417,
+      "model_mape": 0.2042665158766211,
+      "baseline_mape": 0.540821682348455,
+      "model_mae": 4169.841693352372,
+      "model_median_ratio": 0.8882150904852423
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "5",
+      "n": 10152,
+      "model_mape": 0.2509209308441164,
+      "baseline_mape": 0.6410665289671047,
+      "model_mae": 6943.347715523622,
+      "model_median_ratio": 0.8628607189686753
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "6+",
+      "n": 2418,
+      "model_mape": 0.32677300883130606,
+      "baseline_mape": 0.8374117098721359,
+      "model_mae": 12025.528737683328,
+      "model_median_ratio": 0.8496365197396905
+    },
+    {
+      "slice": "bedrooms_bucket",
+      "value": "unknown",
+      "n": 699,
+      "model_mape": 0.18429629181383442,
+      "baseline_mape": 0.6908925286005079,
+      "model_mae": 1877.07478305723,
+      "model_median_ratio": 0.9478440638997433
+    },
+    {
+      "slice": "size_bucket",
+      "value": "50-100",
+      "n": 373388,
+      "model_mape": 0.16307174176881262,
+      "baseline_mape": 0.21182759794975706,
+      "model_mae": 807.608179680004,
+      "model_median_ratio": 0.8917194394170909
+    },
+    {
+      "slice": "size_bucket",
+      "value": "100-200",
+      "n": 283023,
+      "model_mape": 0.1555253781717139,
+      "baseline_mape": 0.27974755028104664,
+      "model_mae": 1376.2829804405953,
+      "model_median_ratio": 0.9211363923397968
+    },
+    {
+      "slice": "size_bucket",
+      "value": "<=50",
+      "n": 161533,
+      "model_mape": 0.19359375394959014,
+      "baseline_mape": 0.26077937220945663,
+      "model_mae": 594.7675362990777,
+      "model_median_ratio": 0.8631661744785191
+    },
+    {
+      "slice": "size_bucket",
+      "value": "200-500",
+      "n": 71392,
+      "model_mape": 0.18254011101991138,
+      "baseline_mape": 0.8016706163866985,
+      "model_mae": 2829.395110643179,
+      "model_median_ratio": 0.9072872147182305
+    },
+    {
+      "slice": "size_bucket",
+      "value": ">500",
+      "n": 27776,
+      "model_mape": 0.21342142197423436,
+      "baseline_mape": 5.396138137036533,
+      "model_mae": 5138.25261191474,
+      "model_median_ratio": 0.9149295862335666
+    },
+    {
+      "slice": "area_seen",
+      "value": "seen in training",
+      "n": 917060,
+      "model_mape": 0.16915128488978423,
+      "baseline_mape": 0.4443327951149033,
+      "model_mae": 1234.0123812089544,
+      "model_median_ratio": 0.8985679587179163
+    },
+    {
+      "slice": "area_seen",
+      "value": "unseen",
+      "n": 52,
+      "model_mape": 0.309426543651791,
+      "baseline_mape": 0.5676317096029174,
+      "model_mae": 3815.6035517867813,
+      "model_median_ratio": 1.015668607643255
+    }
+  ],
+  "areas": {
+    "largest_10": [
+      {
+        "slice": "area_name_en",
+        "value": "Jabal Ali First",
+        "n": 46898,
+        "model_mape": 0.17405778878865308,
+        "baseline_mape": 0.22540713861455555,
+        "model_mae": 831.4468838412832,
+        "model_median_ratio": 0.8596667290812561
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Warsan First",
+        "n": 41739,
+        "model_mape": 0.1634850881648544,
+        "baseline_mape": 0.23539780624835158,
+        "model_mae": 477.91920172229965,
+        "model_median_ratio": 0.8549389721566378
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Barsha South Fourth",
+        "n": 37596,
+        "model_mape": 0.21987838714358604,
+        "baseline_mape": 0.3359455817766758,
+        "model_mae": 1171.6921045020595,
+        "model_median_ratio": 0.8236639692922249
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Marsa Dubai",
+        "n": 35746,
+        "model_mape": 0.26976933801592184,
+        "baseline_mape": 0.308756803718126,
+        "model_mae": 3156.200747709066,
+        "model_median_ratio": 0.8125716737692039
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Nadd Hessa",
+        "n": 33125,
+        "model_mape": 0.14377389249532427,
+        "baseline_mape": 0.26275156442257913,
+        "model_mae": 589.5851764021269,
+        "model_median_ratio": 0.8916053268375738
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Business Bay",
+        "n": 27047,
+        "model_mape": 0.21760166961425167,
+        "baseline_mape": 0.26171694117643457,
+        "model_mae": 1761.7824255629153,
+        "model_median_ratio": 0.823781216396904
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Nahda Second",
+        "n": 25078,
+        "model_mape": 0.11072001056118164,
+        "baseline_mape": 1.0223055777488692,
+        "model_mae": 440.870199920961,
+        "model_median_ratio": 0.9529515831617977
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Barsha First",
+        "n": 23418,
+        "model_mape": 0.14539572853740765,
+        "baseline_mape": 0.5425098598089665,
+        "model_mae": 927.3478473539782,
+        "model_median_ratio": 0.9033236636431818
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Karama",
+        "n": 19574,
+        "model_mape": 0.12857323753333535,
+        "baseline_mape": 0.5769423665836328,
+        "model_mae": 661.2987381884592,
+        "model_median_ratio": 0.9675809654925707
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Qusais First",
+        "n": 19484,
+        "model_mape": 0.10316558492688106,
+        "baseline_mape": 1.021914084256194,
+        "model_mae": 344.8531896946641,
+        "model_median_ratio": 0.9585317718797683
+      }
+    ],
+    "worst_10_with_1000_rows": [
+      {
+        "slice": "area_name_en",
+        "value": "Jabal Ali Industrial First",
+        "n": 1258,
+        "model_mape": 0.6873201466733732,
+        "baseline_mape": 0.94928349889357,
+        "model_mae": 1678.4940201991596,
+        "model_median_ratio": 1.4544247017411247
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Merkadh",
+        "n": 4983,
+        "model_mape": 0.32826256816471444,
+        "baseline_mape": 0.4258436060437451,
+        "model_mae": 3909.880057459489,
+        "model_median_ratio": 0.6807961882398185
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Khairan First",
+        "n": 5514,
+        "model_mape": 0.30824314404174535,
+        "baseline_mape": 0.3455942145684414,
+        "model_mae": 3140.9862879128505,
+        "model_median_ratio": 0.6834410081192152
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Hadaeq Sheikh Mohammed Bin Rashid",
+        "n": 9472,
+        "model_mape": 0.2970566504532133,
+        "baseline_mape": 0.3890059632597994,
+        "model_mae": 4715.815799710918,
+        "model_median_ratio": 0.7138047101970229
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Palm Jumeirah",
+        "n": 8598,
+        "model_mape": 0.2772139483791932,
+        "baseline_mape": 0.3117150577932115,
+        "model_mae": 6900.405716848014,
+        "model_median_ratio": 0.7879335083465586
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Marsa Dubai",
+        "n": 35746,
+        "model_mape": 0.26976933801592184,
+        "baseline_mape": 0.308756803718126,
+        "model_mae": 3156.200747709066,
+        "model_median_ratio": 0.8125716737692039
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Burj Khalifa",
+        "n": 16640,
+        "model_mape": 0.2565119907459169,
+        "baseline_mape": 0.2710322551752431,
+        "model_mae": 3813.3636759253586,
+        "model_median_ratio": 0.7907848060990785
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Thanyah Fifth",
+        "n": 18685,
+        "model_mape": 0.2367956313527215,
+        "baseline_mape": 0.3620964447999593,
+        "model_mae": 2240.1730889116143,
+        "model_median_ratio": 0.8030828317698282
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Al Thanayah Fourth",
+        "n": 5592,
+        "model_mape": 0.2342431717606733,
+        "baseline_mape": 0.28530906713680876,
+        "model_mae": 3962.7988126386167,
+        "model_median_ratio": 0.8245108039568578
+      },
+      {
+        "slice": "area_name_en",
+        "value": "Jumeirah First",
+        "n": 4183,
+        "model_mape": 0.2321262877538565,
+        "baseline_mape": 0.42610664314760915,
+        "model_mae": 3332.551536755835,
+        "model_median_ratio": 0.8829938175456125
+      }
+    ]
+  }
+}

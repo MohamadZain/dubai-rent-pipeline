@@ -1,0 +1,16 @@
+/azureml-envs/azureml_77f882a847a8dcc0c1a1546fb8223885/lib/python3.11/site-packages/azureml/mlflow/_protos/aml_service_pb2.py:10: UserWarning: google.protobuf.service module is deprecated. RPC implementations should provide code generator plugins which generate code specific to the RPC implementation. service.py will be removed in Jan 2025
+  from google.protobuf import service as _service
+snapshot verified: 525948929580fa75195cb597d0837c283fa44fb0d20f920b396feb0d811db93a
+loaded 3,569,746 contracts and 172 baseline areas
+train 2,620,228 rows (2010-2021), test 922,777 rows (2022-2023), 917,112 plausible
+fit 100.0s, 1000 rounds; single-row p95 12.50 ms
+plausible model MAPE 0.1692  baseline MAPE 0.4443  improvement 61.9%  model MAE 1234.2 AED
+all       model MAPE 0.1702  baseline MAPE 52.4846  improvement 99.7%  model MAE 1648.8 AED
+VERDICT (plausible rows): hypothesis SUPPORTED - improvement 61.9% vs required 20%
+  contract_year        2023       n=465,424  model 0.1988  baseline 0.4202  median pred/true 0.850
+  contract_year        2022       n=451,688  model 0.1386  baseline 0.4692  median pred/true 0.942
+  property_type_group  Flat       n=829,954  model 0.1659  baseline 0.4361  median pred/true 0.900
+  property_type_group  Villa      n= 86,621  model 0.2003  baseline 0.5210  median pred/true 0.877
+  property_type_group  Other      n=    537  model 0.1990  baseline 0.8660  median pred/true 0.942
+2026/11/28 10:39:40 INFO mlflow.tracking._tracking_service.client: 🏃 View run dubai-rent-final at: https://qatarcentral.api.azureml.ms/mlflow/v2.0/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/#/experiments/c74dce9a-8279-4331-b4c3-a6c2e973efc3/runs/modest_okra_2l7l8070k6.
+2026/11/28 10:39:40 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: https://qatarcentral.api.azureml.ms/mlflow/v2.0/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/#/experiments/c74dce9a-8279-4331-b4c3-a6c2e973efc3.

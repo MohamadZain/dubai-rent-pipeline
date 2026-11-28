@@ -1,0 +1,12 @@
+{
+  "mode": "final",
+  "rule": "split column of the snapshot: train 2010-2021 (plausible rows), test 2022-2023",
+  "n_train": 2620228,
+  "n_test": 922777,
+  "n_test_plausible": 917112,
+  "membership_sha256": {
+    "train": "f04731231e9b97a21fb4cd573270f7225a69763768d2e3a9b060fcb13e36808f",
+    "test": "d1692730dfbb3e091230d349df9588120f266f791fd8db7b61169e7648590945"
+  },
+  "data_sha256": "525948929580fa75195cb597d0837c283fa44fb0d20f920b396feb0d811db93a"
+}
