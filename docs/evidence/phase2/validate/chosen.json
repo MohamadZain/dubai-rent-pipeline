@@ -1,0 +1,32 @@
+{
+  "setting": "large",
+  "params": {
+    "learning_rate": 0.1,
+    "max_iter": 1000,
+    "max_leaf_nodes": 255,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0
+  },
+  "feature_set": "main",
+  "features": [
+    "area_name_en",
+    "property_type_group",
+    "bedrooms",
+    "sub_type_group",
+    "size_m2",
+    "log_size_m2",
+    "reg_type",
+    "contract_year"
+  ],
+  "val_mape": 0.16703888149256557,
+  "baseline_val_mape": 0.5760588973311601,
+  "val_improvement_vs_baseline": 0.7100315917930531,
+  "reason": "lowest validation MAPE (0.1670) of 3 settings with the main features",
+  "secondary_question": {
+    "val_mape_main": 0.16703888149256557,
+    "val_mape_no_timing": 0.3312898961896808,
+    "val_mape_with_month": 0.17702574692067688,
+    "year_helps": true,
+    "month_helps": false
+  }
+}

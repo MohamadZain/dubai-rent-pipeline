@@ -1,0 +1,12 @@
+{
+  "mode": "validate",
+  "rule": "split='train' rows; train contract_year <= 2020 and plausible_row; validation contract_year = 2021",
+  "n_train": 2229420,
+  "n_val": 393641,
+  "n_val_plausible": 390808,
+  "membership_sha256": {
+    "train": "a52df90cf0ca1208fd97839712bfe2c86423f2b21bf0ab20d81be2bfd4f10aad",
+    "val": "9b1939cb1a8f8857f20b076db517cf72adb9456971ced5128e18335fb9f3e8b7"
+  },
+  "data_sha256": "525948929580fa75195cb597d0837c283fa44fb0d20f920b396feb0d811db93a"
+}

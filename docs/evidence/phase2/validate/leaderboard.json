@@ -1,0 +1,94 @@
+{
+  "baseline": {
+    "all": {
+      "mape": 118.06047554863646,
+      "mae": 458026.83828845166,
+      "median_ape": 0.3021568232211247,
+      "within_10pct": 0.1774840527282473,
+      "within_20pct": 0.34193846677556455,
+      "median_ratio": 1.2740963855421688,
+      "n": 393641
+    },
+    "plausible": {
+      "mape": 0.5760588973311601,
+      "mae": 2803.6136199152947,
+      "median_ape": 0.2990196078431373,
+      "within_10pct": 0.17876297312235165,
+      "within_20pct": 0.34439417821538965,
+      "median_ratio": 1.2723214285714288,
+      "n": 390808
+    }
+  },
+  "runs": [
+    {
+      "name": "small-main",
+      "setting": "small",
+      "feature_set": "main",
+      "rounds": 500,
+      "fit_seconds": 37.2,
+      "val_mape": 0.17569124476758796,
+      "val_mae": 897.9576631246765,
+      "val_median_ape": 0.134978850133743,
+      "val_median_ratio": 1.0903906472671467,
+      "val_mape_all_rows": 0.17659530367660778,
+      "train_mape": 0.12479370505115048,
+      "val_improvement_vs_baseline": 0.6950116635962867
+    },
+    {
+      "name": "medium-main",
+      "setting": "medium",
+      "feature_set": "main",
+      "rounds": 800,
+      "fit_seconds": 69.9,
+      "val_mape": 0.1685130639771568,
+      "val_mae": 854.1909026803862,
+      "val_median_ape": 0.12895675299450043,
+      "val_median_ratio": 1.0888485944543387,
+      "val_mape_all_rows": 0.16949871719266282,
+      "train_mape": 0.11330399997981924,
+      "val_improvement_vs_baseline": 0.7074725088738915
+    },
+    {
+      "name": "large-main",
+      "setting": "large",
+      "feature_set": "main",
+      "rounds": 1000,
+      "fit_seconds": 105.7,
+      "val_mape": 0.16703888149256557,
+      "val_mae": 844.8073079623441,
+      "val_median_ape": 0.12752666816936784,
+      "val_median_ratio": 1.0886279168394464,
+      "val_mape_all_rows": 0.16803157043860426,
+      "train_mape": 0.109575646855616,
+      "val_improvement_vs_baseline": 0.7100315917930531
+    },
+    {
+      "name": "large-no_timing",
+      "setting": "large",
+      "feature_set": "no_timing",
+      "rounds": 1000,
+      "fit_seconds": 101.4,
+      "val_mape": 0.3312898961896808,
+      "val_mae": 1389.6910420876698,
+      "val_median_ape": 0.2852041304428602,
+      "val_median_ratio": 1.2776593535456695,
+      "val_mape_all_rows": 0.33186528650907593,
+      "train_mape": 0.16069934582009243,
+      "val_improvement_vs_baseline": 0.4249027352506431
+    },
+    {
+      "name": "large-with_month",
+      "setting": "large",
+      "feature_set": "with_month",
+      "rounds": 1000,
+      "fit_seconds": 103.6,
+      "val_mape": 0.17702574692067688,
+      "val_mae": 885.9565710276454,
+      "val_median_ape": 0.13348175468139337,
+      "val_median_ratio": 1.085572119681179,
+      "val_mape_all_rows": 0.1779588467375513,
+      "train_mape": 0.10235665784390538,
+      "val_improvement_vs_baseline": 0.692695056458941
+    }
+  ]
+}

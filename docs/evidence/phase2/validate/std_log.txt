@@ -1,0 +1,17 @@
+/azureml-envs/azureml_77f882a847a8dcc0c1a1546fb8223885/lib/python3.11/site-packages/azureml/mlflow/_protos/aml_service_pb2.py:10: UserWarning: google.protobuf.service module is deprecated. RPC implementations should provide code generator plugins which generate code specific to the RPC implementation. service.py will be removed in Jan 2025
+  from google.protobuf import service as _service
+snapshot verified: 525948929580fa75195cb597d0837c283fa44fb0d20f920b396feb0d811db93a
+loaded 3,569,746 contracts and 172 baseline areas
+train 2,229,420 rows (<= 2020), validation 393,641 rows (2021)
+baseline   val MAPE 0.5761  (all rows 118.0605)
+small-main             val MAPE 0.1757  MAE    898.0  train MAPE 0.1248  rounds  500  fit   37.2s
+medium-main            val MAPE 0.1685  MAE    854.2  train MAPE 0.1133  rounds  800  fit   69.9s
+large-main             val MAPE 0.1670  MAE    844.8  train MAPE 0.1096  rounds 1000  fit  105.7s
+large-no_timing        val MAPE 0.3313  MAE   1389.7  train MAPE 0.1607  rounds 1000  fit  101.4s
+large-with_month       val MAPE 0.1770  MAE    886.0  train MAPE 0.1024  rounds 1000  fit  103.6s
+
+CHOSEN: large with the main features - lowest validation MAPE (0.1670) of 3 settings with the main features
+validation improvement vs baseline: 71.0%
+secondary question: {"val_mape_main": 0.16703888149256557, "val_mape_no_timing": 0.3312898961896808, "val_mape_with_month": 0.17702574692067688, "year_helps": true, "month_helps": false}
+2026/11/28 10:14:52 INFO mlflow.tracking._tracking_service.client: 🏃 View run dubai-rent-validate at: https://qatarcentral.api.azureml.ms/mlflow/v2.0/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/#/experiments/c74dce9a-8279-4331-b4c3-a6c2e973efc3/runs/clever_vinegar_fjf68w8wqz.
+2026/11/28 10:14:52 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: https://qatarcentral.api.azureml.ms/mlflow/v2.0/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/#/experiments/c74dce9a-8279-4331-b4c3-a6c2e973efc3.
