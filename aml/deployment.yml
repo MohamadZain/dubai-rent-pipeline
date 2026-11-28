@@ -1,0 +1,16 @@
+# The deployment behind the endpoint (Lab-10 deploy/blue.yml): one exact model version, the scoring
+# script with the code it imports, a serving environment, one VM.
+# Create: az ml online-deployment create -f aml/deployment.yml -g $RG -w $WS --all-traffic
+$schema: https://azuremlschemas.azureedge.net/latest/managedOnlineDeployment.schema.json
+name: blue
+endpoint_name: ep-dubairent-60306080
+model: azureml:dubai-rent-model:1          # the registered version, never "latest"
+code_configuration:
+  code: .                                  # aml/: score.py and dubai_features.py, the same rules training used
+  scoring_script: score.py
+environment: azureml:dubai-rent-inference-env:1
+instance_type: Standard_DS2_v2             # 2 vCPU, 7 GB; Lab-10 size, $0.137/hour in Qatar Central
+instance_count: 1
+request_settings:
+  request_timeout_ms: 10000
+  max_concurrent_requests_per_instance: 2

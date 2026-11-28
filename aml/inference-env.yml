@@ -1,0 +1,10 @@
+# The serving image (Lab-10 deploy/inference-env.yml): same base image as training, serving packages only.
+# Register: az ml environment create -f aml/inference-env.yml -g $RG -w $WS
+$schema: https://azuremlschemas.azureedge.net/latest/environment.schema.json
+name: dubai-rent-inference-env
+version: 1
+image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04
+conda_file: inference-conda.yml
+description: dubai-rent-model serving image - score.py imports plus azureml-inference-server-http
+tags:
+  course: DSAI3202

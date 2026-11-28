@@ -1,0 +1,10 @@
+# The front door (Lab-10 deploy/endpoint.yml): a name, a URL and key authentication. Deployments sit behind it.
+# Create: az ml online-endpoint create -f aml/endpoint.yml -g $RG -w $WS
+# It bills nothing by itself; the deployment's VM bills every hour it exists. Delete both after each session.
+$schema: https://azuremlschemas.azureedge.net/latest/managedOnlineEndpoint.schema.json
+name: ep-dubairent-60306080
+auth_mode: key
+description: DSAI3202 Phase 2 - fair monthly rent for Dubai Ejari contracts (dubai-rent-model)
+tags:
+  course: DSAI3202
+  project: dubai-rent-pipeline

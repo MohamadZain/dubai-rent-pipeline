@@ -7,9 +7,12 @@ The rules are a pandas copy of databricks/../features/05_features.py (Phase 1, S
 features/features_spec.yaml v1:
   property_type_group : Flat (flat, studio, penthouse, hotel apartments) / Villa (any type with "villa") / Other
   bedrooms            : Studio = 0; "N bed rooms+hall" (incl. "+Maids Room") = N; any other label = null
+                        (the real 1-bedroom label is "1bed room+Hall"; the rule parses it as 1)
   sub_type_group      : the sub-type label if it is one of the frequent labels, otherwise "other"
   log_size_m2         : ln(size_m2)
   contract_year/month : from contract_start_date
+
+canonicalise() maps what an endpoint caller typed (any case or spacing) to the exact trained labels.
 
 The frequent sub-type labels are not typed here: the fitted model's encoder learned them from the
 training rows, and frequent_sub_types(model) reads them back, so the endpoint uses exactly the
@@ -31,9 +34,9 @@ FEATURE_SETS = {
 
 # What a caller sends to the endpoint (one object per contract).
 RAW_FIELDS = {
-    "area_name_en": str,          # DLD area name, e.g. "Jumeirah Village Circle"
+    "area_name_en": str,          # official DLD area name, e.g. "Al Barsha South Fourth" (172 trained areas)
     "property_type": str,         # Ejari property type, e.g. "Flat", "Villa", "Studio"
-    "property_sub_type": str,     # Ejari sub-type, e.g. "2 bed rooms+hall", "Studio"
+    "property_sub_type": str,     # Ejari sub-type label: "Studio", "1bed room+Hall", "2 bed rooms+hall" ... "7 bed rooms+hall", "Duplex"
     "size_m2": float,             # property size in square metres, > 10
     "reg_type": str,              # "New" or "Renew"
     "contract_start_date": str,   # "YYYY-MM-DD"
@@ -83,6 +86,61 @@ def model_features(model) -> list:
     """The columns the fitted model expects, in order."""
     reg = getattr(model, "regressor_", model)
     return [str(c) for c in reg.feature_names_in_]
+
+
+def _key(s) -> str:
+    """Comparison key: lower case, no spaces. '1 Bed Room + Hall' -> '1bedroom+hall'."""
+    return re.sub(r"\s+", "", str(s)).lower()
+
+
+def canonicalise(raw: pd.DataFrame, model):
+    """Map what a caller typed to the exact labels the model was trained on.
+
+    Exact labels pass through unchanged, so correct input is scored exactly as in training.
+      property_sub_type : exact -> same ignoring case/spaces -> same bedroom count -> left as typed
+                          (it then becomes "other", with a warning)
+      area_name_en      : exact -> same ignoring case/spaces -> left as typed, with a warning
+                          (an unseen area has no learned effect; the model uses its missing-category branch)
+      reg_type          : New / Renew in any case (score.py has already rejected other values)
+    Returns (canonical frame, per-row list of changes, per-row list of warnings).
+    """
+    subs, areas = sorted(frequent_sub_types(model)), sorted(known_areas(model))
+    sub_by_key = {_key(s): s for s in subs}
+    sub_by_bed = {bedrooms(s): s for s in subs if bedrooms(s) is not None}
+    area_by_key = {_key(a): a for a in areas}
+    out = raw.copy()
+    changes, warnings = [], []
+    for i in raw.index:
+        ch, wa = [], []
+        s = str(raw.at[i, "property_sub_type"]).strip()
+        if s in subs:
+            canon = s
+        elif _key(s) in sub_by_key:
+            canon = sub_by_key[_key(s)]
+        elif bedrooms(s) in sub_by_bed:
+            canon = sub_by_bed[bedrooms(s)]
+        else:
+            canon = s
+            wa.append(f"property_sub_type '{s}' is not one of the trained labels; scored as 'other'")
+        if canon != raw.at[i, "property_sub_type"]:
+            ch.append(f"property_sub_type: '{raw.at[i, 'property_sub_type']}' -> '{canon}'")
+        out.at[i, "property_sub_type"] = canon
+
+        a = re.sub(r"\s+", " ", str(raw.at[i, "area_name_en"])).strip()
+        canon_a = a if a in area_by_key.values() else area_by_key.get(_key(a), a)
+        if canon_a not in area_by_key.values():
+            wa.append(f"area_name_en '{a}' was not seen in training; the prediction has no area information")
+        if canon_a != raw.at[i, "area_name_en"]:
+            ch.append(f"area_name_en: '{raw.at[i, 'area_name_en']}' -> '{canon_a}'")
+        out.at[i, "area_name_en"] = canon_a
+
+        r = str(raw.at[i, "reg_type"]).strip().capitalize()
+        if r != raw.at[i, "reg_type"]:
+            ch.append(f"reg_type: '{raw.at[i, 'reg_type']}' -> '{r}'")
+        out.at[i, "reg_type"] = r
+        changes.append(ch)
+        warnings.append(wa)
+    return out, changes, warnings
 
 
 def raw_to_features(raw: pd.DataFrame, frequent) -> pd.DataFrame:

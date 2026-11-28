@@ -1,0 +1,6 @@
+{"data": [
+  {"id": "example-1", "area_name_en": "Al Barsha South Fourth", "property_type": "Flat",
+   "property_sub_type": "1bed room+Hall", "size_m2": 75, "reg_type": "New", "contract_start_date": "2023-06-01"},
+  {"id": "example-2", "area_name_en": "Palm Jumeirah", "property_type": "Villa",
+   "property_sub_type": "4 bed rooms+hall", "size_m2": 450, "reg_type": "Renew", "contract_start_date": "2022-09-15"}
+]}
