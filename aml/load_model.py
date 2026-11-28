@@ -28,8 +28,8 @@ from dubai_features import (frequent_sub_types, known_areas, model_features, pre
                             raw_to_features)
 
 TOLERANCE = 1e-6   # relative; the same files on the same library versions should agree to rounding
-EXAMPLE = {"area_name_en": "Jumeirah Village Circle", "property_type": "Flat",
-           "property_sub_type": "1 bed rooms+hall", "size_m2": 75.0, "reg_type": "New",
+EXAMPLE = {"area_name_en": "Al Barsha South Fourth", "property_type": "Flat",
+           "property_sub_type": "1bed room+Hall", "size_m2": 75.0, "reg_type": "New",
            "contract_start_date": "2023-06-01"}
 
 
