@@ -1,0 +1,5 @@
+Endpoint ep-dubairent-60306080 (deployment blue, 1 x Standard_DS2_v2)
+Created: 2026-11-28 14:47 (Asia/Riyadh)   Deleted: 2026-11-28 ~15:38   Running time: ~51 min
+Cost at $0.137/hour (Standard_DS2_v2, Qatar Central): ~$0.12
+Kept after deletion: model dubai-rent-model:1, environments dubai-rent-inference-env:1 and sentiment-env:1, data asset dubai-rents-features:1
+Check after delete: az ml online-endpoint list --query "[?name=='ep-dubairent-60306080']" returned no rows (2026-11-28T12:46:10Z)
