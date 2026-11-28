@@ -2,8 +2,7 @@
 
 **Team:** Muzayyan Parkar (60305825), Mohamad Zain (60306080)
 **Course:** DSAI3202, Project Phase 1 (data pipeline, ETL, catalog, EDA, features) and Phase 2 (modeling, validation, deployment)
-**Submitted version:** git tag `phase2-v1` ([browse this version](../../tree/phase2-v1)). Phase 1 as submitted: tag `phase1-v1` ([browse](../../tree/phase1-v1)).
-
+**Submitted version:** git tag `phase2-v2` ([browse this version](../../tree/phase2-v2)). Phase 1 as submitted: tag `phase1-v1` ([browse](../../tree/phase1-v1)).
 Phase 1 turns the 1.41 GB Dubai Land Department rent file into a cleaned, validated and catalogued
 table of **3,569,746 residential Ejari contracts**, plus a versioned feature table and the baseline lookup.
 Phase 2 trains a gradient-boosted model on it, tests the hypothesis on the untouched 2022–2023 contracts,
