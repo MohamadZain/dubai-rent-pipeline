@@ -1,0 +1,53 @@
+{
+  "app_insights_enabled": false,
+  "code_configuration": {
+    "code": "/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/codes/d6cae2f3-cb79-4835-a195-1acae363088e/versions/1",
+    "scoring_script": "score.py"
+  },
+  "creation_context": {
+    "created_at": "2026-11-28T11:49:36.431773+00:00",
+    "created_by": "Mohamad Zain",
+    "last_modified_at": "2026-11-28T11:49:36.431774+00:00"
+  },
+  "egress_public_network_access": "enabled",
+  "endpoint_name": "ep-dubairent-60306080",
+  "environment": "azureml:/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/environments/dubai-rent-inference-env/versions/1",
+  "environment_variables": {
+    "AML_APP_ROOT": "/var/azureml-app/aml",
+    "AZUREML_ENTRY_SCRIPT": "score.py",
+    "AZUREML_MODEL_DIR": "/var/azureml-app/azureml-models/dubai-rent-model/1"
+  },
+  "id": "/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/onlineEndpoints/ep-dubairent-60306080/deployments/blue",
+  "instance_count": 1,
+  "instance_type": "Standard_DS2_v2",
+  "liveness_probe": {
+    "failure_threshold": 30,
+    "initial_delay": 10,
+    "period": 10,
+    "success_threshold": 1,
+    "timeout": 2
+  },
+  "model": "azureml:/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/models/dubai-rent-model/versions/1",
+  "name": "blue",
+  "properties": {
+    "AzureAsyncOperationUri": "https://management.azure.com/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/providers/Microsoft.MachineLearningServices/locations/qatarcentral/mfeOperationsStatus/odidp:07c96136-af40-4de0-95e3-f32d2d8a5a89:66d2b41a-746b-454d-b030-6529ab485f76?api-version=2023-04-01-preview"
+  },
+  "provisioning_state": "Succeeded",
+  "readiness_probe": {
+    "failure_threshold": 30,
+    "initial_delay": 10,
+    "period": 10,
+    "success_threshold": 1,
+    "timeout": 2
+  },
+  "request_settings": {
+    "max_concurrent_requests_per_instance": 2,
+    "request_timeout_ms": 10000
+  },
+  "resourceGroup": "rg-dsai3202-mohamad-60306080",
+  "scale_settings": {
+    "type": "default"
+  },
+  "tags": {},
+  "type": "managed"
+}

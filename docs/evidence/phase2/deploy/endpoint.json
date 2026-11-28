@@ -1,0 +1,33 @@
+{
+  "auth_mode": "key",
+  "description": "DSAI3202 Phase 2 - fair monthly rent for Dubai Ejari contracts (dubai-rent-model)",
+  "id": "/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourceGroups/rg-dsai3202-mohamad-60306080/providers/Microsoft.MachineLearningServices/workspaces/mlwdsai320260306080/onlineEndpoints/ep-dubairent-60306080",
+  "identity": {
+    "principal_id": "2434c709-f33b-4f6e-b23a-9cc70ce4fab2",
+    "tenant_id": "b30f4b44-46c6-4070-9997-f87b38d4771c",
+    "type": "system_assigned"
+  },
+  "kind": "Managed",
+  "location": "qatarcentral",
+  "mirror_traffic": {},
+  "name": "ep-dubairent-60306080",
+  "openapi_uri": "https://ep-dubairent-60306080.qatarcentral.inference.ml.azure.com/swagger.json",
+  "properties": {
+    "AzureAsyncOperationUri": "https://management.azure.com/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/providers/Microsoft.MachineLearningServices/locations/qatarcentral/mfeOperationsStatus/oeidp:07c96136-af40-4de0-95e3-f32d2d8a5a89:b6898a9b-20fb-4f57-accb-d4670616cfac?api-version=2022-02-01-preview",
+    "azureml.onlineendpointid": "/subscriptions/0b475409-9d7c-4dff-a07b-084eff651874/resourcegroups/rg-dsai3202-mohamad-60306080/providers/microsoft.machinelearningservices/workspaces/mlwdsai320260306080/onlineendpoints/ep-dubairent-60306080",
+    "createdAt": "2026-11-28T11:47:41.065745+0000",
+    "createdBy": "Mohamad Zain",
+    "lastModifiedAt": "2026-11-28T11:57:20.022914+0000"
+  },
+  "provisioning_state": "Succeeded",
+  "public_network_access": "enabled",
+  "resourceGroup": "rg-dsai3202-mohamad-60306080",
+  "scoring_uri": "https://ep-dubairent-60306080.qatarcentral.inference.ml.azure.com/score",
+  "tags": {
+    "course": "DSAI3202",
+    "project": "dubai-rent-pipeline"
+  },
+  "traffic": {
+    "blue": 100
+  }
+}
