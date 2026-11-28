@@ -1,0 +1,1217 @@
+{
+  "endpoint": "ep-dubairent-60306080",
+  "model": "dubai-rent-model:1",
+  "served_by": [
+    "blue dubai-rent-model:1"
+  ],
+  "inputs": "fixed holdout check rows from the final job (docs/evidence/phase2/final/check_rows.json), as raw records; rows with size outside the accepted 10-2000 m2 removed",
+  "rows_fixed": 200,
+  "rows_sent": 200,
+  "matched_by_id": 200,
+  "tolerance_aed": 0.01,
+  "max_abs_difference_aed": 0.0,
+  "same": true,
+  "local_vs_evaluated_max_abs_aed": 0.004999943429538689,
+  "rows": [
+    {
+      "id": "CNT1931974376",
+      "local": 2152.8,
+      "endpoint": 2152.8,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2087638683",
+      "local": 4155.65,
+      "endpoint": 4155.65,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1856974886",
+      "local": 4321.88,
+      "endpoint": 4321.88,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2082630553",
+      "local": 5468.31,
+      "endpoint": 5468.31,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1996717265",
+      "local": 5504.54,
+      "endpoint": 5504.54,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1874169917",
+      "local": 3606.48,
+      "endpoint": 3606.48,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2098942656",
+      "local": 3798.47,
+      "endpoint": 3798.47,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2050943810",
+      "local": 2242.16,
+      "endpoint": 2242.16,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1965654665",
+      "local": 9910.08,
+      "endpoint": 9910.08,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2076121706",
+      "local": 3871.1,
+      "endpoint": 3871.1,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2091744556",
+      "local": 6858.42,
+      "endpoint": 6858.42,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2087376935",
+      "local": 5035.4,
+      "endpoint": 5035.4,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2074065457",
+      "local": 4625.89,
+      "endpoint": 4625.89,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1808919452",
+      "local": 2044.6,
+      "endpoint": 2044.6,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2073521221",
+      "local": 4204.8,
+      "endpoint": 4204.8,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2093930739",
+      "local": 3983.15,
+      "endpoint": 3983.15,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2079039546",
+      "local": 2478.89,
+      "endpoint": 2478.89,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2064344913",
+      "local": 1922.99,
+      "endpoint": 1922.99,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2087579406",
+      "local": 6594.99,
+      "endpoint": 6594.99,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1904886311",
+      "local": 2047.95,
+      "endpoint": 2047.95,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2045336290",
+      "local": 2050.95,
+      "endpoint": 2050.95,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2006796647",
+      "local": 4222.6,
+      "endpoint": 4222.6,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1970925309",
+      "local": 2747.51,
+      "endpoint": 2747.51,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2078281206",
+      "local": 2721.44,
+      "endpoint": 2721.44,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2081890200",
+      "local": 4641.74,
+      "endpoint": 4641.74,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2103961884",
+      "local": 3298.6,
+      "endpoint": 3298.6,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2017169312",
+      "local": 4601.13,
+      "endpoint": 4601.13,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2080638956",
+      "local": 2720.92,
+      "endpoint": 2720.92,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2004698108",
+      "local": 7319.54,
+      "endpoint": 7319.54,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2018041637",
+      "local": 4125.8,
+      "endpoint": 4125.8,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1840597246",
+      "local": 2455.27,
+      "endpoint": 2455.27,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2087877736",
+      "local": 7529.38,
+      "endpoint": 7529.38,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2088883819",
+      "local": 3184.23,
+      "endpoint": 3184.23,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2099114086",
+      "local": 2490.07,
+      "endpoint": 2490.07,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2088848980",
+      "local": 2589.39,
+      "endpoint": 2589.39,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2042626209",
+      "local": 2509.42,
+      "endpoint": 2509.42,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1853166216",
+      "local": 2411.2,
+      "endpoint": 2411.2,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2077292146",
+      "local": 6178.93,
+      "endpoint": 6178.93,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1926044933",
+      "local": 2985.12,
+      "endpoint": 2985.12,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1971297071",
+      "local": 6045.62,
+      "endpoint": 6045.62,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2082612130",
+      "local": 1510.54,
+      "endpoint": 1510.54,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2072499617",
+      "local": 4407.06,
+      "endpoint": 4407.06,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2096055586",
+      "local": 2775.13,
+      "endpoint": 2775.13,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2076585106",
+      "local": 4452.97,
+      "endpoint": 4452.97,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1893575081",
+      "local": 9095.63,
+      "endpoint": 9095.63,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2087949756",
+      "local": 6941.31,
+      "endpoint": 6941.31,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2021996564",
+      "local": 7130.55,
+      "endpoint": 7130.55,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2078183496",
+      "local": 1926.0,
+      "endpoint": 1926.0,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1963238400",
+      "local": 2769.63,
+      "endpoint": 2769.63,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1994725793",
+      "local": 3130.53,
+      "endpoint": 3130.53,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2103532794",
+      "local": 5317.92,
+      "endpoint": 5317.92,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2094815516",
+      "local": 3584.05,
+      "endpoint": 3584.05,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1897987123",
+      "local": 5665.38,
+      "endpoint": 5665.38,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2104341434",
+      "local": 1320.51,
+      "endpoint": 1320.51,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2073578549",
+      "local": 2642.5,
+      "endpoint": 2642.5,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2014446065",
+      "local": 3950.32,
+      "endpoint": 3950.32,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1958144696",
+      "local": 15476.27,
+      "endpoint": 15476.27,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2016619209",
+      "local": 4642.97,
+      "endpoint": 4642.97,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2082540352",
+      "local": 12884.76,
+      "endpoint": 12884.76,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2078154645",
+      "local": 1748.98,
+      "endpoint": 1748.98,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1903752798",
+      "local": 2402.05,
+      "endpoint": 2402.05,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2096340186",
+      "local": 7746.63,
+      "endpoint": 7746.63,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1822910500",
+      "local": 3613.33,
+      "endpoint": 3613.33,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2086435801",
+      "local": 2619.37,
+      "endpoint": 2619.37,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2087164117",
+      "local": 6216.15,
+      "endpoint": 6216.15,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2098053976",
+      "local": 2478.89,
+      "endpoint": 2478.89,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2086142165",
+      "local": 2734.63,
+      "endpoint": 2734.63,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2085627883",
+      "local": 4116.12,
+      "endpoint": 4116.12,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1835339135",
+      "local": 3209.07,
+      "endpoint": 3209.07,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2078942046",
+      "local": 52090.48,
+      "endpoint": 52090.48,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2079636483",
+      "local": 5912.8,
+      "endpoint": 5912.8,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2093703666",
+      "local": 3773.53,
+      "endpoint": 3773.53,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2099388148",
+      "local": 4475.79,
+      "endpoint": 4475.79,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2012798694",
+      "local": 2202.36,
+      "endpoint": 2202.36,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1996603377",
+      "local": 9612.65,
+      "endpoint": 9612.65,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1982651887",
+      "local": 8342.94,
+      "endpoint": 8342.94,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2080565595",
+      "local": 8061.85,
+      "endpoint": 8061.85,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2085378700",
+      "local": 3650.03,
+      "endpoint": 3650.03,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2097551491",
+      "local": 4150.9,
+      "endpoint": 4150.9,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2042390626",
+      "local": 5768.31,
+      "endpoint": 5768.31,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1927113836",
+      "local": 2683.42,
+      "endpoint": 2683.42,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2081076728",
+      "local": 6560.5,
+      "endpoint": 6560.5,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2094930192",
+      "local": 2744.16,
+      "endpoint": 2744.16,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2082379936",
+      "local": 20685.8,
+      "endpoint": 20685.8,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2093193700",
+      "local": 1897.79,
+      "endpoint": 1897.79,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2058548087",
+      "local": 1475.01,
+      "endpoint": 1475.01,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1956844727",
+      "local": 1378.54,
+      "endpoint": 1378.54,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2103985857",
+      "local": 6777.66,
+      "endpoint": 6777.66,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1944984081",
+      "local": 3059.28,
+      "endpoint": 3059.28,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2062739734",
+      "local": 4393.44,
+      "endpoint": 4393.44,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2084181646",
+      "local": 2507.81,
+      "endpoint": 2507.81,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2079658776",
+      "local": 8532.55,
+      "endpoint": 8532.55,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1962625926",
+      "local": 2997.32,
+      "endpoint": 2997.32,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2038758814",
+      "local": 8288.58,
+      "endpoint": 8288.58,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1951738853",
+      "local": 1844.09,
+      "endpoint": 1844.09,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2104336418",
+      "local": 6559.95,
+      "endpoint": 6559.95,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1919978086",
+      "local": 18852.91,
+      "endpoint": 18852.91,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2051949454",
+      "local": 2311.0,
+      "endpoint": 2311.0,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2000066693",
+      "local": 3039.77,
+      "endpoint": 3039.77,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1997152059",
+      "local": 4341.66,
+      "endpoint": 4341.66,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2081772057",
+      "local": 3728.95,
+      "endpoint": 3728.95,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2037657495",
+      "local": 3473.25,
+      "endpoint": 3473.25,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1828357749",
+      "local": 3912.14,
+      "endpoint": 3912.14,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2089638219",
+      "local": 4153.47,
+      "endpoint": 4153.47,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1901488587",
+      "local": 3780.13,
+      "endpoint": 3780.13,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2103410275",
+      "local": 2606.63,
+      "endpoint": 2606.63,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2083764006",
+      "local": 2172.68,
+      "endpoint": 2172.68,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2056727871",
+      "local": 9362.44,
+      "endpoint": 9362.44,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1834983916",
+      "local": 7308.89,
+      "endpoint": 7308.89,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2087238062",
+      "local": 3534.28,
+      "endpoint": 3534.28,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2077900229",
+      "local": 1977.19,
+      "endpoint": 1977.19,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2093922726",
+      "local": 3133.41,
+      "endpoint": 3133.41,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2083830466",
+      "local": 3056.1,
+      "endpoint": 3056.1,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1997790213",
+      "local": 6307.07,
+      "endpoint": 6307.07,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2080093939",
+      "local": 3679.74,
+      "endpoint": 3679.74,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1899289312",
+      "local": 2115.92,
+      "endpoint": 2115.92,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1892682186",
+      "local": 3390.35,
+      "endpoint": 3390.35,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2079119117",
+      "local": 6936.42,
+      "endpoint": 6936.42,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1892270826",
+      "local": 5444.56,
+      "endpoint": 5444.56,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2087786707",
+      "local": 3023.93,
+      "endpoint": 3023.93,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1983198674",
+      "local": 3667.21,
+      "endpoint": 3667.21,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1953178721",
+      "local": 3927.33,
+      "endpoint": 3927.33,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1942104731",
+      "local": 4807.6,
+      "endpoint": 4807.6,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1909921428",
+      "local": 1995.87,
+      "endpoint": 1995.87,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1936564553",
+      "local": 8180.54,
+      "endpoint": 8180.54,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1968667879",
+      "local": 3528.49,
+      "endpoint": 3528.49,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1843185091",
+      "local": 3598.88,
+      "endpoint": 3598.88,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2080074952",
+      "local": 3119.74,
+      "endpoint": 3119.74,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2035239138",
+      "local": 5534.05,
+      "endpoint": 5534.05,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2099692836",
+      "local": 5967.13,
+      "endpoint": 5967.13,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1943908976",
+      "local": 5054.66,
+      "endpoint": 5054.66,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1831054189",
+      "local": 4082.81,
+      "endpoint": 4082.81,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2084453736",
+      "local": 2655.38,
+      "endpoint": 2655.38,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2036259457",
+      "local": 6942.19,
+      "endpoint": 6942.19,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2084644814",
+      "local": 1660.45,
+      "endpoint": 1660.45,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2081757319",
+      "local": 2455.45,
+      "endpoint": 2455.45,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2097064014",
+      "local": 1800.99,
+      "endpoint": 1800.99,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1915807397",
+      "local": 2133.53,
+      "endpoint": 2133.53,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1885152016",
+      "local": 2849.27,
+      "endpoint": 2849.27,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2001392968",
+      "local": 5935.81,
+      "endpoint": 5935.81,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2018835464",
+      "local": 7195.77,
+      "endpoint": 7195.77,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1815724146",
+      "local": 4654.41,
+      "endpoint": 4654.41,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2047804392",
+      "local": 4445.7,
+      "endpoint": 4445.7,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1801760441",
+      "local": 3392.25,
+      "endpoint": 3392.25,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2089240794",
+      "local": 3740.15,
+      "endpoint": 3740.15,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2081469302",
+      "local": 20289.1,
+      "endpoint": 20289.1,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2005850071",
+      "local": 4638.02,
+      "endpoint": 4638.02,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2091760001",
+      "local": 3437.29,
+      "endpoint": 3437.29,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2100300213",
+      "local": 2827.46,
+      "endpoint": 2827.46,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1966010056",
+      "local": 7621.43,
+      "endpoint": 7621.43,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2034807389",
+      "local": 2541.83,
+      "endpoint": 2541.83,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2099039086",
+      "local": 3096.21,
+      "endpoint": 3096.21,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2081511298",
+      "local": 3892.39,
+      "endpoint": 3892.39,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2104052029",
+      "local": 3124.51,
+      "endpoint": 3124.51,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2070781502",
+      "local": 3607.8,
+      "endpoint": 3607.8,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2045202909",
+      "local": 6026.66,
+      "endpoint": 6026.66,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1831319788",
+      "local": 3145.58,
+      "endpoint": 3145.58,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2063127607",
+      "local": 7116.32,
+      "endpoint": 7116.32,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2067196557",
+      "local": 6963.82,
+      "endpoint": 6963.82,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1840992216",
+      "local": 7960.31,
+      "endpoint": 7960.31,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1993979427",
+      "local": 9798.2,
+      "endpoint": 9798.2,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2079607851",
+      "local": 2898.23,
+      "endpoint": 2898.23,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1990588407",
+      "local": 3690.86,
+      "endpoint": 3690.86,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2031735381",
+      "local": 1669.27,
+      "endpoint": 1669.27,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1873992765",
+      "local": 3294.72,
+      "endpoint": 3294.72,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2090361665",
+      "local": 1706.65,
+      "endpoint": 1706.65,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2089383166",
+      "local": 4866.02,
+      "endpoint": 4866.02,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2099732226",
+      "local": 8103.14,
+      "endpoint": 8103.14,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1977784694",
+      "local": 2076.85,
+      "endpoint": 2076.85,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2090331717",
+      "local": 5900.57,
+      "endpoint": 5900.57,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1972490322",
+      "local": 11617.42,
+      "endpoint": 11617.42,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1802246278",
+      "local": 5736.78,
+      "endpoint": 5736.78,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2066881456",
+      "local": 1473.57,
+      "endpoint": 1473.57,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1870751611",
+      "local": 1668.27,
+      "endpoint": 1668.27,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2065232015",
+      "local": 2058.21,
+      "endpoint": 2058.21,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2057363675",
+      "local": 7473.43,
+      "endpoint": 7473.43,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1999364286",
+      "local": 5029.36,
+      "endpoint": 5029.36,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2070408920",
+      "local": 11673.78,
+      "endpoint": 11673.78,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2082040516",
+      "local": 2190.99,
+      "endpoint": 2190.99,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1981610546",
+      "local": 2175.83,
+      "endpoint": 2175.83,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2069819167",
+      "local": 3897.46,
+      "endpoint": 3897.46,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1828207596",
+      "local": 7448.84,
+      "endpoint": 7448.84,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1854060626",
+      "local": 9253.4,
+      "endpoint": 9253.4,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2049323992",
+      "local": 3765.44,
+      "endpoint": 3765.44,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1966890576",
+      "local": 1569.0,
+      "endpoint": 1569.0,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2100973946",
+      "local": 6044.58,
+      "endpoint": 6044.58,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1912328206",
+      "local": 5306.44,
+      "endpoint": 5306.44,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2086464636",
+      "local": 4407.06,
+      "endpoint": 4407.06,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2013377887",
+      "local": 6052.71,
+      "endpoint": 6052.71,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2057357616",
+      "local": 5712.92,
+      "endpoint": 5712.92,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2088218526",
+      "local": 3976.64,
+      "endpoint": 3976.64,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2094323717",
+      "local": 7022.68,
+      "endpoint": 7022.68,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1910099195",
+      "local": 9491.48,
+      "endpoint": 9491.48,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT1797947865",
+      "local": 6085.26,
+      "endpoint": 6085.26,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT2091707596",
+      "local": 1947.28,
+      "endpoint": 1947.28,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2083571816",
+      "local": 5438.4,
+      "endpoint": 5438.4,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1848077586",
+      "local": 2499.28,
+      "endpoint": 2499.28,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CNT2096665321",
+      "local": 9253.4,
+      "endpoint": 9253.4,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1982979987",
+      "local": 7505.59,
+      "endpoint": 7505.59,
+      "abs_diff": 0.0
+    },
+    {
+      "id": "CRT1838259986",
+      "local": 6743.5,
+      "endpoint": 6743.5,
+      "abs_diff": 0.0
+    }
+  ]
+}

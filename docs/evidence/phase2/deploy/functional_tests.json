@@ -1,0 +1,324 @@
+{
+  "endpoint": "ep-dubairent-60306080",
+  "model": "dubai-rent-model:1",
+  "passed": 13,
+  "total": 13,
+  "variant_same_prediction": true,
+  "published_contract": {
+    "expected_fields": {
+      "area_name_en": "str",
+      "property_type": "str",
+      "property_sub_type": "str",
+      "size_m2": "float",
+      "reg_type": "str",
+      "contract_start_date": "str"
+    },
+    "accepted_property_sub_type": [
+      "1bed room+Hall",
+      "2 bed rooms+hall",
+      "3 bed rooms+hall",
+      "4 bed rooms+hall",
+      "5 bed rooms+hall",
+      "6 bed rooms+hall",
+      "7 bed rooms+hall",
+      "Duplex",
+      "Studio"
+    ],
+    "reg_type": [
+      "New",
+      "Renew"
+    ],
+    "size_m2": "number, 10 < size <= 2000",
+    "contract_start_date": "YYYY-MM-DD",
+    "max_records": 1000
+  },
+  "cases": [
+    {
+      "case": "valid_sample",
+      "shows": "two real-label records, with ids",
+      "expect": "ok",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 91.6,
+      "input": "{\"data\": [{\"id\": \"example-1\", \"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"size_m2\": 75, \"reg_type\": \"New\", \"contract_start_date\": \"2023-06-01\"}, {\"id\": \"example-2\", \"area_name_en\": \"Palm Jumeirah\", \"property_type\": \"Villa\", \"property_sub_type\": \"4 bed rooms+hall\", \"size_m2\": 450, \"reg_type\": \"Renew\", \"contract_start_date\": \"2022-09-15\" ...",
+      "output": {
+        "predictions": [
+          3477.2,
+          21562.79
+        ],
+        "unit": "AED per month",
+        "model": "dubai-rent-model:1",
+        "n": 2,
+        "ids": [
+          "example-1",
+          "example-2"
+        ]
+      }
+    },
+    {
+      "case": "valid_exact",
+      "shows": "one record with exact trained labels",
+      "expect": "ok",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 72.6,
+      "input": "{\"data\": [{\"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"size_m2\": 75, \"reg_type\": \"New\", \"contract_start_date\": \"2023-06-01\"}]}",
+      "output": {
+        "predictions": [
+          3477.2
+        ],
+        "unit": "AED per month",
+        "model": "dubai-rent-model:1",
+        "n": 1
+      }
+    },
+    {
+      "case": "valid_spelling_variant",
+      "shows": "same record typed differently: normalised, same prediction",
+      "expect": "ok",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 54.5,
+      "input": "{\"data\": [{\"area_name_en\": \"al barsha  south fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1 Bed Rooms + Hall\", \"size_m2\": 75, \"reg_type\": \"new\", \"contract_start_date\": \"2023-06-01\"}]}",
+      "output": {
+        "predictions": [
+          3477.2
+        ],
+        "unit": "AED per month",
+        "model": "dubai-rent-model:1",
+        "n": 1,
+        "normalised": {
+          "0": [
+            "property_sub_type: '1 Bed Rooms + Hall' -> '1bed room+Hall'",
+            "area_name_en: 'al barsha  south fourth' -> 'Al Barsha South Fourth'",
+            "reg_type: 'new' -> 'New'"
+          ]
+        }
+      }
+    },
+    {
+      "case": "valid_unknown_labels",
+      "shows": "unseen area and sub-type, future year: predicted with warnings",
+      "expect": "ok",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 57.4,
+      "input": "{\"data\": [{\"area_name_en\": \"JVC\", \"property_type\": \"Flat\", \"property_sub_type\": \"Penthouse\", \"size_m2\": 75, \"reg_type\": \"New\", \"contract_start_date\": \"2026-01-01\"}]}",
+      "output": {
+        "predictions": [
+          3063.39
+        ],
+        "unit": "AED per month",
+        "model": "dubai-rent-model:1",
+        "n": 1,
+        "warnings": {
+          "0": [
+            "property_sub_type 'Penthouse' is not one of the trained labels; scored as 'other'",
+            "area_name_en 'JVC' was not seen in training; the prediction has no area information",
+            "contract year 2026 is after the evaluated years (2022-2023); the model treats it like its last training year, 2021"
+          ]
+        }
+      }
+    },
+    {
+      "case": "invalid_empty_body",
+      "shows": "check 1: no body",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 15.2,
+      "input": "",
+      "output": {
+        "error": "empty body: send {\"data\": [{...}, ...]}",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000
+      }
+    },
+    {
+      "case": "invalid_not_json",
+      "shows": "check 2: not JSON",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 31.2,
+      "input": "{not json",
+      "output": {
+        "error": "body is not valid JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000
+      }
+    },
+    {
+      "case": "invalid_no_data_key",
+      "shows": "check 3: wrong shape",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 20.5,
+      "input": "{\"rows\": [{\"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"size_m2\": 75, \"reg_type\": \"New\", \"contract_start_date\": \"2023-06-01\"}]}",
+      "output": {
+        "error": "missing top-level key 'data'",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000
+      }
+    },
+    {
+      "case": "invalid_too_many_rows",
+      "shows": "check 3: over 1000 records",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 26.8,
+      "input": "1001 copies of the valid_exact record",
+      "output": {
+        "error": "too many records: 1001 (max 1000 per request); split the request",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000,
+        "rows_received": 1001
+      }
+    },
+    {
+      "case": "invalid_missing_field",
+      "shows": "check 4: size_m2 missing",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 19.3,
+      "input": "{\"data\": [{\"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"reg_type\": \"New\", \"contract_start_date\": \"2023-06-01\"}]}",
+      "output": {
+        "error": "missing field(s): size_m2",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000,
+        "missing": [
+          "size_m2"
+        ]
+      }
+    },
+    {
+      "case": "invalid_wrong_type",
+      "shows": "check 5: text where a number belongs",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 23.0,
+      "input": "{\"data\": [{\"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"size_m2\": \"big\", \"reg_type\": \"New\", \"contract_start_date\": \"2023-06-01\"}]}",
+      "output": {
+        "error": "invalid value(s): size_m2: expected a number above 10 and at most 2000, got 'big'",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000,
+        "invalid": {
+          "size_m2": "expected a number above 10 and at most 2000, got 'big'"
+        }
+      }
+    },
+    {
+      "case": "invalid_size_out_of_range",
+      "shows": "check 5: a Phase-1 data-entry size",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 27.9,
+      "input": "{\"data\": [{\"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"size_m2\": 930000000, \"reg_type\": \"New\", \"contract_start_date\": \"2023-06-01\"}]}",
+      "output": {
+        "error": "invalid value(s): size_m2: expected a number above 10 and at most 2000, got 930000000",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000,
+        "invalid": {
+          "size_m2": "expected a number above 10 and at most 2000, got 930000000"
+        }
+      }
+    },
+    {
+      "case": "invalid_reg_type",
+      "shows": "check 5: not New/Renew",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 19.7,
+      "input": "{\"data\": [{\"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"size_m2\": 75, \"reg_type\": \"Monthly\", \"contract_start_date\": \"2023-06-01\"}]}",
+      "output": {
+        "error": "invalid value(s): reg_type: expected New or Renew, got 'Monthly'",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000,
+        "invalid": {
+          "reg_type": "expected New or Renew, got 'Monthly'"
+        }
+      }
+    },
+    {
+      "case": "invalid_date_format",
+      "shows": "check 5: date not YYYY-MM-DD",
+      "expect": "error",
+      "http_status": 200,
+      "served_by": "blue",
+      "passed": true,
+      "ms": 23.9,
+      "input": "{\"data\": [{\"area_name_en\": \"Al Barsha South Fourth\", \"property_type\": \"Flat\", \"property_sub_type\": \"1bed room+Hall\", \"size_m2\": 75, \"reg_type\": \"New\", \"contract_start_date\": \"01/06/2023\"}]}",
+      "output": {
+        "error": "invalid value(s): contract_start_date: expected YYYY-MM-DD between 2010 and 2030, got '01/06/2023'",
+        "reg_type": [
+          "New",
+          "Renew"
+        ],
+        "size_m2": "number, 10 < size <= 2000",
+        "contract_start_date": "YYYY-MM-DD",
+        "max_records": 1000,
+        "invalid": {
+          "contract_start_date": "expected YYYY-MM-DD between 2010 and 2030, got '01/06/2023'"
+        }
+      }
+    }
+  ]
+}

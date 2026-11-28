@@ -1,0 +1,19 @@
+{
+  "endpoint": "ep-dubairent-60306080",
+  "model": "dubai-rent-model:1",
+  "measured_from": "the VM, one record per request, sequential",
+  "requests": 200,
+  "successful": 200,
+  "failures": 0,
+  "wall_seconds": 8.9,
+  "throughput_rps": 22.44,
+  "p50_ms": 42.3,
+  "p95_ms": 53.4,
+  "p99_ms": 73.5,
+  "max_ms": 151.5,
+  "mean_ms": 44.4,
+  "target_p95_ms": 1000.0,
+  "target_met": true,
+  "instance": "1 x Standard_DS2_v2",
+  "model_compute_p95_ms_in_training_job": 12.5
+}
